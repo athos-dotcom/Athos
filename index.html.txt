@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Anthos | Floral Design</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: "Georgia", serif;
+      background-color: #faf9f7;
+      color: #2e2e2e;
+      line-height: 1.6;
+    }
+
+    header {
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .brand {
+      font-size: 28px;
+      letter-spacing: 2px;
+    }
+
+    .lang-toggle a {
+      margin-left: 10px;
+      cursor: pointer;
+      text-decoration: none;
+      color: #2e2e2e;
+      font-size: 14px;
+    }
+
+    section {
+      padding: 80px 40px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h1, h2 {
+      font-weight: normal;
+      letter-spacing: 1px;
+    }
+
+    h1 {
+      font-size: 42px;
+      margin-bottom: 20px;
+    }
+
+    h2 {
+      font-size: 30px;
+      margin-bottom: 15px;
+    }
+
+    p {
+      max-width: 700px;
+    }
+
+    .cta {
+      margin-top: 30px;
+    }
+
+    .cta a {
+      padding: 12px 30px;
+      border: 1px solid #2e2e2e;
+      text-decoration: none;
+      color: #2e2e2e;
+      font-size: 14px;
+      letter-spacing: 1px;
+    }
+
+    .cta a:hover {
+      background-color: #2e2e2e;
+      color: #fff;
+    }
+
+    form {
+      max-width: 500px;
+      margin-top: 30px;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      font-family: inherit;
+    }
+
+    button {
+      padding: 12px 25px;
+      background: none;
+      border: 1px solid #2e2e2e;
+      cursor: pointer;
+      letter-spacing: 1px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px;
+      font-size: 13px;
+      color: #777;
+    }
+
+    .es { display: none; }
+  </style>
+
+  <script>
+    function switchLang(lang) {
+      document.querySelectorAll('.en').forEach(e => e.style.display = lang === 'en' ? 'block' : 'none');
+      document.querySelectorAll('.es').forEach(e => e.style.display = lang === 'es' ? 'block' : 'none');
+    }
+  </script>
+</head>
+
+<body>
+
+<header>
+  <div class="brand">ANTHOS</div>
+  <div class="lang-toggle">
+    <a onclick="switchLang('en')">EN</a> |
+    <a onclick="switchLang('es')">ES</a>
+  </div>
+</header>
+
+<section>
+  <div class="en">
+    <h1>Flowers designed with intention</h1>
+    <p>
+      Anthos creates elegant bouquets and personalized floral sets, crafted on request for meaningful moments.
+    </p>
+    <p>
+      Delivery available upon request in <strong>Lomas de Chapultepec, Polanco, and Interlomas</strong>.
+    </p>
+    <div class="cta">
+      <a href="#request">Request a bouquet</a>
+    </div>
+  </div>
+
+  <div class="es">
+    <h1>Flores diseñadas con intención</h1>
+    <p>
+      Anthos crea ramos elegantes y arreglos florales personalizados, elaborados bajo pedido para momentos especiales.
+    </p>
+    <p>
+      Entregas bajo pedido en <strong>Lomas de Chapultepec, Polanco e Interlomas</strong>.
+    </p>
+    <div class="cta">
+      <a href="#request">Solicitar un ramo</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="en">
+    <h2>Bouquets</h2>
+    <p>
+      A curated selection of timeless floral arrangements, available upon request.
+    </p>
+  </div>
+
+  <div class="es">
+    <h2>Ramos</h2>
+    <p>
+      Una selección curada de arreglos florales atemporales, disponibles bajo pedido.
+    </p>
+  </div>
+</section>
+
+<section>
+  <div class="en">
+    <h2>Personalized flower sets</h2>
+    <p>
+      Designed specifically for you. Choose the occasion, color palette, and style — we take care of the rest.
+    </p>
+  </div>
+
+  <div class="es">
+    <h2>Arreglos florales personalizados</h2>
+    <p>
+      Diseñados especialmente para ti. Elige la ocasión, paleta de colores y estilo — nosotros nos encargamos del resto.
+    </p>
+  </div>
+</section>
+
+<section id="request">
+  <div class="en">
+    <h2>Request your flowers</h2>
+    <form action="https://formspree.io/f/yourformid" method="POST">
+      <input type="text" name="name" placeholder="Your name" required>
+      <input type="email" name="email" placeholder="Your email" required>
+      <textarea name="message" placeholder="Tell us about your request" required></textarea>
+      <button type="submit">Send request</button>
+    </form>
+  </div>
+
+  <div class="es">
+    <h2>Solicita tus flores</h2>
+    <form action="https://formspree.io/f/yourformid" method="POST">
+      <input type="text" name="name" placeholder="Nombre" required>
+      <input type="email" name="email" placeholder="Correo electrónico" required>
+      <textarea name="message" placeholder="Cuéntanos sobre tu solicitud" required></textarea>
+      <button type="submit">Enviar solicitud</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  © Anthos — Floral Design
+</footer>
+
+</body>
+</html>
